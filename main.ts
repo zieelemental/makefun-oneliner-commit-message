@@ -23,6 +23,8 @@ const CANDIDATES: Candidate[] = [
   { text: "hotfix: reverted the weekend; production was not ready to be perceived before coffee", scores: [8, 8, 7, 9, 9] },
   { text: "fix: the cron job overslept on Monday and took the database down with it", scores: [9, 7, 8, 9, 8] },
   { text: "fix(prod): deployed Friday's 'temporary' fix on Monday; it has now filed for permanence", scores: [9, 8, 8, 8, 9] },
+  { text: "fix(prod): the server woke up on Monday, checked the calendar, and immediately filed for sick leave", scores: [9, 8, 9, 9, 8] },
+  { text: "fix: Monday broke the build; I fixed it by blaming the weekend and pushing to prod anyway", scores: [8, 8, 8, 8, 8] },
 ];
 
 function total(c: Candidate): number {
